@@ -1,0 +1,17 @@
+.{
+    .name = .tiny_str_match,
+    .version = "0.0.1",
+    .minimum_zig_version = "0.15.1",
+    .dependencies = .{
+        .tiny_str_match = .{
+            .url = "https://github.com/matyalatte/tiny-str-match/archive/62bcb1659d4ffde539316203e5e6ee8bda8caed1.tar.gz",
+            .hash = "N-V-__8AAGnhAAAgqPlF0xrm-9CS3YCObt-aqndld3VNOrk0",
+        },
+    },
+    .paths = .{
+        "build.zig",
+        "build.zig.zon",
+        "LICENSE",
+    },
+    .fingerprint = 0x7c6fb2c86f848140,
+}
